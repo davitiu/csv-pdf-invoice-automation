@@ -88,7 +88,7 @@ Email is sent via SMTP using secure authentication (TLS)
 
 📂 Project Structure
 
-'''
+```
 project_invoice/
 │
 ├── main.py                 # Entry point (orchestration)
