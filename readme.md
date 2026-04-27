@@ -104,8 +104,9 @@ This project includes sample files to test all edge cases safely.
 
 ## 📊 CSV Samples
 
-### File                Purpose
 ```
+File                Purpose
+
 invoice.csv Normal  invoice (CSV) test
 invoice.pdf Normal  invoice (PDF) test
 csv_messy.csv   Extra spaces + inconsistent formatting
