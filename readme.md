@@ -86,7 +86,9 @@ Original file is attached
 
 Email is sent via SMTP using secure authentication (TLS)
 
-```📂 Project Structure
+📂 Project Structure
+
+'''
 project_invoice/
 │
 ├── main.py                 # Entry point (orchestration)
